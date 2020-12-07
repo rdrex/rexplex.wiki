@@ -16,7 +16,7 @@
 
 ### Media Players
 * Plex
-* Jellyfin
+* [Jellyfin](https://github.com/rdrex/rexplex/wiki/Jellyfin)
 
 
 
